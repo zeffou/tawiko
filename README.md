@@ -8,7 +8,7 @@ A fast, native Git client for macOS.
 
 <p align="center">
   <a href="https://github.com/zeffou/tawiko/releases/latest/download/Tawiko.dmg"><b>⬇ Download Tawiko for Mac</b></a><br>
-  <a href="https://spire-bh8.pages.dev/">Website</a>
+  <a href="https://tawiko.com/">Website</a>
 </p>
 
 ## Install
@@ -20,7 +20,7 @@ A fast, native Git client for macOS.
 4. Open or clone a repository. If it lives in Documents, Desktop or Downloads,
    macOS asks you to let Tawiko read that folder.
 
-The green **Code** button downloads the app as well. Tawiko is signed and
+Tawiko is signed and
 notarized by Apple, looks for new versions once a day, and you can check from
 **Tawiko → Check for Updates…**.
 
